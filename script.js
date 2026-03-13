@@ -1,0 +1,1 @@
+console.log("Art Gallery Website Loaded");
